@@ -1,0 +1,15 @@
+Date,Category,Description,Amount,Payment_Mode
+2026-09-03,Food,Mess extra + chai,120,UPI
+2026-09-10,Transport,Metro,60,Card
+2026-09-18,Stationery,Notebooks,250,Cash
+2026-09-25,Food,Canteen lunch,150,UPI
+2026-10-02,Food,Snacks,90,UPI
+2026-10-12,Recharge,Mobile recharge,299,UPI
+2026-10-20,Transport,Cab,400,Card
+2026-10-28,Food,Dinner with friends,500,Cash
+2026-11-05,Books,DSA book,550,UPI
+2026-11-14,Food,Canteen,180,UPI
+2026-11-22,Transport,Auto,120,Cash
+
+2026-12-01,Food,snacks,60.0,UPI
+2026-12-05,Books,buy a book,600.0,Cash
